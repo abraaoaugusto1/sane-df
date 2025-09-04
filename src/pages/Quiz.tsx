@@ -14,7 +14,7 @@ interface Pergunta {
   dificuldade: "facil" | "dificil";
 }
 
-const perguntas: Pergunta[] = [
+const perguntasBase: Pergunta[] = [
   // Perguntas Fáceis
   {
     id: 1,
@@ -137,8 +137,79 @@ const perguntas: Pergunta[] = [
     resposta_correta: 1,
     explicacao: "Gentrificação verde ocorre quando melhorias ambientais valorizam imóveis, expulsando população de baixa renda. É crucial implementar melhorias mantendo acessibilidade habitacional.",
     dificuldade: "dificil"
+  },
+  {
+    id: 11,
+    pergunta: "Qual é a principal causa da diferença de saneamento entre regiões do DF?",
+    opcoes: [
+      "Diferenças geográficas naturais",
+      "Desigualdade socioeconômica histórica",
+      "Preferências da população",
+      "Disponibilidade de água"
+    ],
+    resposta_correta: 1,
+    explicacao: "A diferença no saneamento reflete desigualdades socioeconômicas históricas, onde áreas de maior renda receberam investimentos prioritários.",
+    dificuldade: "facil"
+  },
+  {
+    id: 12,
+    pergunta: "O saneamento básico inclui:",
+    opcoes: [
+      "Apenas água potável",
+      "Água, esgoto, lixo e drenagem urbana",
+      "Só coleta de lixo",
+      "Apenas tratamento de esgoto"
+    ],
+    resposta_correta: 1,
+    explicacao: "Saneamento básico engloba quatro serviços: abastecimento de água, esgotamento sanitário, manejo de resíduos sólidos e drenagem urbana.",
+    dificuldade: "facil"
+  },
+  {
+    id: 13,
+    pergunta: "A Lei 11.445/2007 estabelece:",
+    opcoes: [
+      "Proibição do saneamento privado",
+      "Diretrizes nacionais para o saneamento básico",
+      "Criação da CAESB",
+      "Fim das desigualdades raciais"
+    ],
+    resposta_correta: 1,
+    explicacao: "A Lei 11.445/2007 é o Marco Legal do Saneamento, estabelecendo diretrizes nacionais para o saneamento básico no Brasil.",
+    dificuldade: "facil"
+  },
+  {
+    id: 14,
+    pergunta: "No contexto do DF, qual indicador melhor demonstra racismo ambiental?",
+    opcoes: [
+      "Diferença de temperatura entre regiões",
+      "Correlação inversa entre % população negra e cobertura de saneamento",
+      "Quantidade de parques por região",
+      "Número de hospitais"
+    ],
+    resposta_correta: 1,
+    explicacao: "Dados mostram correlação inversa significativa: quanto maior o percentual de população negra, menor a cobertura de saneamento (Sol Nascente 80% negros, 32% saneamento vs. Lago Sul 15% negros, 97% saneamento).",
+    dificuldade: "dificil"
+  },
+  {
+    id: 15,
+    pergunta: "Qual estratégia de políticas públicas seria mais eficaz para combater o racismo ambiental no saneamento do DF?",
+    opcoes: [
+      "Investimento proporcional igual em todas as regiões",
+      "Ação afirmativa priorizando regiões com maiores vulnerabilidades",
+      "Privatização total dos serviços",
+      "Foco apenas em soluções tecnológicas"
+    ],
+    resposta_correta: 1,
+    explicacao: "Políticas eficazes requerem ação afirmativa, priorizando investimentos em regiões com maiores vulnerabilidades socioambientais para corrigir desigualdades históricas.",
+    dificuldade: "dificil"
   }
 ];
+
+// Função para sortear perguntas aleatoriamente
+const sortearPerguntas = (perguntas: Pergunta[], quantidade: number): Pergunta[] => {
+  const perguntasEmbaralhadas = [...perguntas].sort(() => Math.random() - 0.5);
+  return perguntasEmbaralhadas.slice(0, quantidade);
+};
 
 const Quiz = () => {
   const [modo, setModo] = useState<"selecao" | "facil" | "dificil" | "resultado">("selecao");
@@ -149,10 +220,9 @@ const Quiz = () => {
   const [acertos, setAcertos] = useState(0);
   const [tempoRestante, setTempoRestante] = useState(0);
   const [timerAtivo, setTimerAtivo] = useState(false);
+  const [perguntas, setPerguntas] = useState<Pergunta[]>([]);
 
-  const perguntasFiltradas = perguntas.filter(p => 
-    modo === "facil" ? p.dificuldade === "facil" : p.dificuldade === "dificil"
-  );
+  const perguntasFiltradas = perguntas;
 
   const perguntaCorrente = perguntasFiltradas[perguntaAtual];
   const totalPerguntas = perguntasFiltradas.length;
@@ -176,6 +246,11 @@ const Quiz = () => {
   }, [timerAtivo, tempoRestante, respostas]);
 
   const iniciarQuiz = (dificuldade: "facil" | "dificil") => {
+    // Filtra perguntas por dificuldade e sorteia 7 de cada
+    const perguntasPorDificuldade = perguntasBase.filter(p => p.dificuldade === dificuldade);
+    const perguntasSorteadas = sortearPerguntas(perguntasPorDificuldade, 7);
+    
+    setPerguntas(perguntasSorteadas);
     setModo(dificuldade);
     setPerguntaAtual(0);
     setRespostas([]);
@@ -259,10 +334,10 @@ const Quiz = () => {
               </CardHeader>
               <CardContent>
                 <ul className="text-sm space-y-1 mb-4">
-                  <li>• 5 perguntas conceituais</li>
+                  <li>• 7 perguntas aleatórias conceituais</li>
                   <li>• Conceitos fundamentais</li>
                   <li>• Ideal para iniciantes</li>
-                  <li>• Tempo estimado: 5 minutos</li>
+                  <li>• Tempo estimado: 7 minutos</li>
                 </ul>
                 <Button 
                   onClick={() => iniciarQuiz("facil")} 
@@ -286,7 +361,7 @@ const Quiz = () => {
               </CardHeader>
               <CardContent>
                 <ul className="text-sm space-y-1 mb-4">
-                  <li>• 5 perguntas analíticas</li>
+                  <li>• 7 perguntas aleatórias analíticas</li>
                   <li>• Correlações estatísticas</li>
                   <li>• Análise de políticas públicas</li>
                   <li>• Tempo estimado: 10 minutos</li>

@@ -14,37 +14,33 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="text-md font-medium text-foreground mb-4">Arquivos de Pesquisa</h4>
+            <h4 className="text-md font-medium text-foreground mb-4">Fontes de Dados</h4>
             <div className="space-y-2 text-sm text-muted-foreground">
               <div className="space-y-1">
-                <p>📈 Relatórios de análise</p>
-                <input type="file" className="text-xs w-full" accept=".pdf,.doc,.docx" />
+                <p>📊 <strong>IBGE</strong> - Instituto Brasileiro de Geografia e Estatística</p>
+                <p className="text-xs">Dados demográficos e socioeconômicos do Distrito Federal</p>
               </div>
               <div className="space-y-1">
-                <p>📊 Planilhas de dados</p>
-                <input type="file" className="text-xs w-full" accept=".xlsx,.csv" />
+                <p>🚰 <strong>CAESB</strong> - Companhia de Saneamento Ambiental do DF</p>
+                <p className="text-xs">Informações sobre cobertura de saneamento básico</p>
               </div>
               <div className="space-y-1">
-                <p>🗺️ Mapas georeferenciados</p>
-                <input type="file" className="text-xs w-full" accept=".shp,.kml,.geojson" />
-              </div>
-              <div className="space-y-1">
-                <p>📚 Bibliografia especializada</p>
-                <input type="file" className="text-xs w-full" accept=".pdf,.bib" />
+                <p>🏛️ <strong>GDF</strong> - Governo do Distrito Federal</p>
+                <p className="text-xs">Políticas públicas e indicadores sociais</p>
               </div>
             </div>
           </div>
 
           <div>
-            <h4 className="text-md font-medium text-foreground mb-4">Links e Fontes</h4>
+            <h4 className="text-md font-medium text-foreground mb-4">Metodologia</h4>
             <div className="space-y-2 text-sm text-muted-foreground">
               <div className="space-y-1">
-                <p>📊 Dados demográficos: IBGE</p>
-                <textarea className="w-full text-xs p-1 bg-background border rounded" placeholder="Cole links aqui..." rows={2} />
+                <p>🔬 <strong>Análise Correlacional</strong></p>
+                <p className="text-xs">Correlação entre variáveis demográficas e ambientais</p>
               </div>
               <div className="space-y-1">
-                <p>🚰 Saneamento: CAESB</p>
-                <textarea className="w-full text-xs p-1 bg-background border rounded" placeholder="Cole links aqui..." rows={2} />
+                <p>🗺️ <strong>Mapeamento Georreferenciado</strong></p>
+                <p className="text-xs">Visualização espacial das desigualdades ambientais</p>
               </div>
             </div>
           </div>
