@@ -1,36 +1,10 @@
-import React, { useState } from "react";
+import React from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { Play, Upload, FileVideo, Users, Clock, BookOpen } from "lucide-react";
+import { FileVideo, Users, Clock } from "lucide-react";
 
 const VideoEducativo = () => {
-  const [videoUrl, setVideoUrl] = useState("");
-  const [videoCarregado, setVideoCarregado] = useState(false);
-  const [adminVideoUrl, setAdminVideoUrl] = useState(""); // URL privada do admin
-
-  const carregarVideo = () => {
-    if (videoUrl.trim()) {
-      setVideoCarregado(true);
-    }
-  };
-
-  const extrairIdYoutube = (url: string) => {
-    const regex = /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/;
-    const match = url.match(regex);
-    return match ? match[1] : null;
-  };
-
-  const formatarUrlEmbed = (url: string) => {
-    const videoId = extrairIdYoutube(url);
-    if (videoId) {
-      return `https://www.youtube.com/embed/${videoId}`;
-    }
-    return url;
-  };
 
   return (
     <div className="min-h-screen pt-8 pb-16">
@@ -59,70 +33,13 @@ const VideoEducativo = () => {
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                {!adminVideoUrl ? (
-                  <div className="space-y-4">
-                    <div className="aspect-video bg-gradient-to-br from-earth-100 to-earth-200 rounded-lg flex flex-col items-center justify-center text-center p-8">
-                      <Upload className="h-16 w-16 text-earth-600 mb-4" />
-                      <h3 className="text-xl font-semibold mb-2 text-foreground">Vídeo do Professor</h3>
-                      <p className="text-muted-foreground mb-4">
-                        Vídeo disponível para visualização
-                      </p>
-                      
-                      {/* Área administrativa oculta */}
-                      <div className="w-full max-w-md space-y-3" style={{opacity: 0.1}}>
-                        <Input
-                          type="password"
-                          placeholder="URL do vídeo (acesso restrito)"
-                          value={videoUrl}
-                          onChange={(e) => {
-                            setVideoUrl(e.target.value);
-                            setAdminVideoUrl(e.target.value);
-                          }}
-                        />
-                        <input 
-                          type="file" 
-                          accept="video/*" 
-                          className="w-full text-xs"
-                          onChange={(e) => {
-                            if (e.target.files?.[0]) {
-                              setAdminVideoUrl(URL.createObjectURL(e.target.files[0]));
-                            }
-                          }}
-                        />
-                        <Button 
-                          onClick={() => setVideoCarregado(true)}
-                          disabled={!adminVideoUrl}
-                          className="w-full"
-                          size="sm"
-                        >
-                          <Play className="h-4 w-4 mr-2" />
-                          Configurar
-                        </Button>
-                      </div>
-                    </div>
-                  </div>
-                ) : (
-                  <div className="space-y-4">
-                    <div className="aspect-video rounded-lg overflow-hidden">
-                      {adminVideoUrl.includes('youtube') || adminVideoUrl.includes('vimeo') ? (
-                        <iframe
-                          src={formatarUrlEmbed(adminVideoUrl)}
-                          title="Vídeo Educativo"
-                          className="w-full h-full"
-                          allowFullScreen
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        />
-                      ) : (
-                        <video
-                          src={adminVideoUrl}
-                          controls
-                          className="w-full h-full"
-                          title="Vídeo Educativo"
-                        />
-                      )}
-                    </div>
-                  </div>
-                )}
+                <div className="aspect-video bg-gradient-to-br from-earth-100 to-earth-200 rounded-lg flex flex-col items-center justify-center text-center p-8">
+                  <FileVideo className="h-16 w-16 text-earth-600 mb-4" />
+                  <h3 className="text-xl font-semibold mb-2 text-foreground">Vídeo Educativo</h3>
+                  <p className="text-muted-foreground">
+                    Conteúdo educativo será disponibilizado via sistema de gerenciamento
+                  </p>
+                </div>
               </CardContent>
             </Card>
 
