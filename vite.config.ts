@@ -18,5 +18,25 @@ export default defineConfig(({ mode }) => ({
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
+    dedupe: ['react', 'react-dom']
   },
+  optimizeDeps: {
+    include: [
+      'react',
+      'react-dom',
+      'leaflet',
+      '@radix-ui/react-accordion',
+      '@radix-ui/react-dropdown-menu',
+      '@radix-ui/react-hover-card',
+      '@radix-ui/react-popover'
+    ]
+  },
+  build: {
+    rollupOptions: {
+      external: (id) => {
+        // Não externalizar dependências essenciais
+        return false;
+      }
+    }
+  }
 }));
