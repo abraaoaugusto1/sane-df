@@ -117,17 +117,14 @@ const Home = () => {
                 <Link to="/mapa">
                   <Button className="w-full">Explorar Mapa</Button>
                 </Link>
+                {/* TODO: Seção para fontes e arquivos será implementada futuramente
                 <div className="mt-4 p-3 bg-muted rounded-lg">
                   <p className="text-sm text-muted-foreground font-medium">📋 Fontes e Arquivos:</p>
-                  <div className="text-xs text-muted-foreground mt-2 space-y-1">
-                    <input type="file" className="hidden" id="mapa-files" multiple />
-                    <textarea 
-                      placeholder="Cole aqui links para dados IBGE/CAESB, shapefiles georeferenciados, planilhas de análise..."
-                      className="w-full p-2 text-xs bg-background border rounded resize-none"
-                      rows={3}
-                    />
+                  <div className="text-xs text-muted-foreground mt-2">
+                    Links para dados IBGE/CAESB, shapefiles georeferenciados, planilhas de análise...
                   </div>
                 </div>
+                */}
               </CardContent>
             </Card>
 
@@ -143,17 +140,14 @@ const Home = () => {
                 <Link to="/racismo-ambiental">
                   <Button className="w-full">Ler Conteúdo</Button>
                 </Link>
+                {/* TODO: Seção para fontes e arquivos será implementada futuramente
                 <div className="mt-4 p-3 bg-muted rounded-lg">
                   <p className="text-sm text-muted-foreground font-medium">📚 Fontes e Arquivos:</p>
-                  <div className="text-xs text-muted-foreground mt-2 space-y-1">
-                    <input type="file" className="hidden" id="racismo-files" multiple />
-                    <textarea 
-                      placeholder="Cole aqui links para estudos acadêmicos, relatórios governamentais, bibliografia especializada..."
-                      className="w-full p-2 text-xs bg-background border rounded resize-none"
-                      rows={3}
-                    />
+                  <div className="text-xs text-muted-foreground mt-2">
+                    Links para estudos acadêmicos, relatórios governamentais, bibliografia especializada...
                   </div>
                 </div>
+                */}
               </CardContent>
             </Card>
           </div>

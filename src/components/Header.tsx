@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Droplets, Home, Map, FileText, Download } from "lucide-react";
+import { Droplets, Home, Map, FileText } from "lucide-react";
+import MobileMenu from "./MobileMenu";
 
 const Header = () => {
   const location = useLocation();
@@ -72,13 +73,7 @@ const Header = () => {
             </Link>
           </nav>
 
-          <div className="md:hidden">
-            <Button variant="ghost" size="sm">
-              <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-              </svg>
-            </Button>
-          </div>
+          <MobileMenu />
         </div>
       </div>
     </header>

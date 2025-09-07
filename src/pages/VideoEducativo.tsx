@@ -39,6 +39,17 @@ const VideoEducativo = () => {
                   <p className="text-muted-foreground">
                     Conteúdo educativo será disponibilizado via sistema de gerenciamento
                   </p>
+                  {/* TODO: Substituir por player do YouTube quando disponível
+                  <iframe 
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/VIDEO_ID_AQUI"
+                    title="Racismo Ambiental no Distrito Federal"
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  ></iframe>
+                  */}
                 </div>
               </CardContent>
             </Card>
@@ -111,6 +122,13 @@ const VideoEducativo = () => {
                 <div className="text-center">
                   <div className="w-20 h-20 bg-gradient-to-br from-earth-500 to-earth-700 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">
                     Prof
+                    {/* TODO: Substituir por imagem do professor quando disponível
+                    <img 
+                      src="/assets/professor-photo.jpg" 
+                      alt="Professor" 
+                      className="w-full h-full rounded-full object-cover"
+                    />
+                    */}
                   </div>
                   <p className="text-sm text-muted-foreground">
                     Professor especialista em Geografia Urbana e Políticas Ambientais
@@ -166,6 +184,20 @@ const VideoEducativo = () => {
 
           </div>
         </div>
+
+        {/* TODO: Seção para fontes e arquivos será implementada futuramente
+        <Card className="mt-8">
+          <CardHeader>
+            <CardTitle>📚 Fontes e Materiais Complementares</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-sm text-muted-foreground">
+              Aqui estarão disponíveis materiais complementares, artigos científicos e 
+              recursos audiovisuais relacionados ao tema do vídeo.
+            </p>
+          </CardContent>
+        </Card>
+        */}
       </div>
     </div>
   );
