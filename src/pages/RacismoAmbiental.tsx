@@ -284,6 +284,7 @@ const RacismoAmbiental = () => {
               </div>
             </div>
 
+            {/* 
             <Separator className="my-6" />
 
             <div>
@@ -307,6 +308,7 @@ const RacismoAmbiental = () => {
                 </Button>
               </div>
             </div>
+            */}
           </CardContent>
         </Card>
 
