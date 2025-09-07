@@ -15,7 +15,7 @@ interface Pergunta {
 }
 
 const perguntasBase: Pergunta[] = [
-  // Perguntas Fáceis
+  // Perguntas Fáceis (10 perguntas)
   {
     id: 1,
     pergunta: "O que é racismo ambiental?",
@@ -71,75 +71,8 @@ const perguntasBase: Pergunta[] = [
     explicacao: "Os dados mostram clara correlação: regiões com população majoritariamente branca (Plano Piloto, Lago Sul) têm melhor saneamento que regiões com população majoritariamente negra (Sol Nascente, Fercal).",
     dificuldade: "facil"
   },
-
-  // Perguntas Difíceis
   {
     id: 6,
-    pergunta: "Analisando os dados do DF, qual é a principal correlação entre IDH e acesso ao saneamento?",
-    opcoes: [
-      "IDH alto = saneamento precário",
-      "IDH e saneamento não se correlacionam",
-      "IDH alto = melhor saneamento (r > 0.8)",
-      "IDH médio = melhor saneamento"
-    ],
-    resposta_correta: 2,
-    explicacao: "Existe forte correlação positiva (r > 0.8) entre IDH e saneamento: regiões como Lago Sul (IDH 0.942, saneamento 97%) versus Sol Nascente (IDH 0.545, saneamento 32%).",
-    dificuldade: "dificil"
-  },
-  {
-    id: 7,
-    pergunta: "O conceito de 'vulnerabilidade socioambiental' no contexto do DF considera:",
-    opcoes: [
-      "Apenas fatores econômicos",
-      "Interseção entre classe, raça e exposição ambiental",
-      "Somente a localização geográfica",
-      "Apenas fatores climáticos"
-    ],
-    resposta_correta: 1,
-    explicacao: "Vulnerabilidade socioambiental analisa como fatores socioeconômicos (renda, raça, educação) se interseccionam com riscos ambientais, criando desigualdades na exposição a poluição e acesso a recursos.",
-    dificuldade: "dificil"
-  },
-  {
-    id: 8,
-    pergunta: "Qual fator mais impacta a incidência de doenças relacionadas ao saneamento?",
-    opcoes: [
-      "Idade da população",
-      "Densidade populacional apenas",
-      "Combinação de saneamento precário + baixa renda + pouco acesso à saúde",
-      "Localização geográfica apenas"
-    ],
-    resposta_correta: 2,
-    explicacao: "A incidência de doenças resulta da combinação de múltiplos fatores: saneamento inadequado, baixa renda (que limita acesso à saúde preventiva) e vulnerabilidade social.",
-    dificuldade: "dificil"
-  },
-  {
-    id: 9,
-    pergunta: "No contexto das políticas públicas de saneamento no DF, qual estratégia seria mais eficaz para reduzir o racismo ambiental?",
-    opcoes: [
-      "Construir mais parques no Plano Piloto",
-      "Priorizar investimentos em regiões com piores indicadores socioeconômicos",
-      "Focar apenas em soluções tecnológicas",
-      "Ignorar fatores raciais nas políticas"
-    ],
-    resposta_correta: 1,
-    explicacao: "A equidade racial exige priorização de investimentos em regiões com piores indicadores (Sol Nascente, Fercal, SCIA), combinando saneamento, saúde e desenvolvimento socioeconômico.",
-    dificuldade: "dificil"
-  },
-  {
-    id: 10,
-    pergunta: "A 'gentrificação verde' é um risco porque:",
-    opcoes: [
-      "Áreas verdes são ruins para a população",
-      "Pode expulsar população original após valorização imobiliária",
-      "Verde atrai muitos turistas",
-      "Plantas consomem muita água"
-    ],
-    resposta_correta: 1,
-    explicacao: "Gentrificação verde ocorre quando melhorias ambientais valorizam imóveis, expulsando população de baixa renda. É crucial implementar melhorias mantendo acessibilidade habitacional.",
-    dificuldade: "dificil"
-  },
-  {
-    id: 11,
     pergunta: "Qual é a principal causa da diferença de saneamento entre regiões do DF?",
     opcoes: [
       "Diferenças geográficas naturais",
@@ -152,7 +85,7 @@ const perguntasBase: Pergunta[] = [
     dificuldade: "facil"
   },
   {
-    id: 12,
+    id: 7,
     pergunta: "O saneamento básico inclui:",
     opcoes: [
       "Apenas água potável",
@@ -165,7 +98,7 @@ const perguntasBase: Pergunta[] = [
     dificuldade: "facil"
   },
   {
-    id: 13,
+    id: 8,
     pergunta: "A Lei 11.445/2007 estabelece:",
     opcoes: [
       "Proibição do saneamento privado",
@@ -178,7 +111,95 @@ const perguntasBase: Pergunta[] = [
     dificuldade: "facil"
   },
   {
+    id: 9,
+    pergunta: "Qual órgão é responsável pelo saneamento no Distrito Federal?",
+    opcoes: ["IBAMA", "CAESB", "ANVISA", "FUNASA"],
+    resposta_correta: 1,
+    explicacao: "A CAESB (Companhia de Saneamento Ambiental do Distrito Federal) é responsável pelos serviços de abastecimento de água e esgotamento sanitário no DF.",
+    dificuldade: "facil"
+  },
+  {
+    id: 10,
+    pergunta: "O que caracteriza uma região ambientalmente vulnerável?",
+    opcoes: [
+      "Alto índice de criminalidade",
+      "Falta de transporte público",
+      "Exposição a riscos ambientais e poucos recursos para enfrentá-los",
+      "Muitas indústrias na região"
+    ],
+    resposta_correta: 2,
+    explicacao: "Vulnerabilidade ambiental se caracteriza pela exposição a riscos ambientais (poluição, falta de saneamento) combinada com baixa capacidade de resposta e adaptação.",
+    dificuldade: "facil"
+  },
+
+  // Perguntas Difíceis (10 perguntas)
+  {
+    id: 11,
+    pergunta: "Analisando os dados do DF, qual é a principal correlação entre IDH e acesso ao saneamento?",
+    opcoes: [
+      "IDH alto = saneamento precário",
+      "IDH e saneamento não se correlacionam",
+      "IDH alto = melhor saneamento (r > 0.8)",
+      "IDH médio = melhor saneamento"
+    ],
+    resposta_correta: 2,
+    explicacao: "Existe forte correlação positiva (r > 0.8) entre IDH e saneamento: regiões como Lago Sul (IDH 0.942, saneamento 97%) versus Sol Nascente (IDH 0.545, saneamento 32%).",
+    dificuldade: "dificil"
+  },
+  {
+    id: 12,
+    pergunta: "O conceito de 'vulnerabilidade socioambiental' no contexto do DF considera:",
+    opcoes: [
+      "Apenas fatores econômicos",
+      "Interseção entre classe, raça e exposição ambiental",
+      "Somente a localização geográfica",
+      "Apenas fatores climáticos"
+    ],
+    resposta_correta: 1,
+    explicacao: "Vulnerabilidade socioambiental analisa como fatores socioeconômicos (renda, raça, educação) se interseccionam com riscos ambientais, criando desigualdades na exposição a poluição e acesso a recursos.",
+    dificuldade: "dificil"
+  },
+  {
+    id: 13,
+    pergunta: "Qual fator mais impacta a incidência de doenças relacionadas ao saneamento?",
+    opcoes: [
+      "Idade da população",
+      "Densidade populacional apenas",
+      "Combinação de saneamento precário + baixa renda + pouco acesso à saúde",
+      "Localização geográfica apenas"
+    ],
+    resposta_correta: 2,
+    explicacao: "A incidência de doenças resulta da combinação de múltiplos fatores: saneamento inadequado, baixa renda (que limita acesso à saúde preventiva) e vulnerabilidade social.",
+    dificuldade: "dificil"
+  },
+  {
     id: 14,
+    pergunta: "No contexto das políticas públicas de saneamento no DF, qual estratégia seria mais eficaz para reduzir o racismo ambiental?",
+    opcoes: [
+      "Construir mais parques no Plano Piloto",
+      "Priorizar investimentos em regiões com piores indicadores socioeconômicos",
+      "Focar apenas em soluções tecnológicas",
+      "Ignorar fatores raciais nas políticas"
+    ],
+    resposta_correta: 1,
+    explicacao: "A equidade racial exige priorização de investimentos em regiões com piores indicadores (Sol Nascente, Fercal, SCIA), combinando saneamento, saúde e desenvolvimento socioeconômico.",
+    dificuldade: "dificil"
+  },
+  {
+    id: 15,
+    pergunta: "A 'gentrificação verde' é um risco porque:",
+    opcoes: [
+      "Áreas verdes são ruins para a população",
+      "Pode expulsar população original após valorização imobiliária",
+      "Verde atrai muitos turistas",
+      "Plantas consomem muita água"
+    ],
+    resposta_correta: 1,
+    explicacao: "Gentrificação verde ocorre quando melhorias ambientais valorizam imóveis, expulsando população de baixa renda. É crucial implementar melhorias mantendo acessibilidade habitacional.",
+    dificuldade: "dificil"
+  },
+  {
+    id: 16,
     pergunta: "No contexto do DF, qual indicador melhor demonstra racismo ambiental?",
     opcoes: [
       "Diferença de temperatura entre regiões",
@@ -191,7 +212,7 @@ const perguntasBase: Pergunta[] = [
     dificuldade: "dificil"
   },
   {
-    id: 15,
+    id: 17,
     pergunta: "Qual estratégia de políticas públicas seria mais eficaz para combater o racismo ambiental no saneamento do DF?",
     opcoes: [
       "Investimento proporcional igual em todas as regiões",
@@ -201,6 +222,45 @@ const perguntasBase: Pergunta[] = [
     ],
     resposta_correta: 1,
     explicacao: "Políticas eficazes requerem ação afirmativa, priorizando investimentos em regiões com maiores vulnerabilidades socioambientais para corrigir desigualdades históricas.",
+    dificuldade: "dificil"
+  },
+  {
+    id: 18,
+    pergunta: "A interseccionalidade no racismo ambiental significa que:",
+    opcoes: [
+      "Diferentes formas de discriminação se combinam",
+      "Apenas a raça importa nas questões ambientais",
+      "Classe social não influencia exposição ambiental",
+      "Gênero não afeta vulnerabilidade ambiental"
+    ],
+    resposta_correta: 0,
+    explicacao: "Interseccionalidade reconhece que raça, classe, gênero e outros fatores se combinam, criando múltiplas camadas de discriminação e vulnerabilidade ambiental.",
+    dificuldade: "dificil"
+  },
+  {
+    id: 19,
+    pergunta: "Qual conceito explica melhor a distribuição desigual de riscos ambientais no DF?",
+    opcoes: [
+      "Determinismo geográfico",
+      "Racismo estrutural e segregação urbana",
+      "Preferências individuais de moradia",
+      "Acaso histórico"
+    ],
+    resposta_correta: 1,
+    explicacao: "A distribuição desigual resulta de racismo estrutural e segregação urbana histórica, que concentraram população negra em áreas periféricas com menor infraestrutura.",
+    dificuldade: "dificil"
+  },
+  {
+    id: 20,
+    pergunta: "No modelo de 'justiça ambiental', qual princípio é fundamental?",
+    opcoes: [
+      "Eficiência econômica acima de tudo",
+      "Distribuição equitativa de benefícios e riscos ambientais",
+      "Crescimento urbano sem limites",
+      "Prioridade para áreas centrais"
+    ],
+    resposta_correta: 1,
+    explicacao: "Justiça ambiental baseia-se na distribuição equitativa de benefícios e riscos ambientais, garantindo que nenhum grupo suporte desproporcionalmente os custos ambientais.",
     dificuldade: "dificil"
   }
 ];
@@ -246,9 +306,10 @@ const Quiz = () => {
   }, [timerAtivo, tempoRestante, respostas]);
 
   const iniciarQuiz = (dificuldade: "facil" | "dificil") => {
-    // Filtra perguntas por dificuldade e sorteia 7 de cada
+    // Filtra perguntas por dificuldade e sorteia
     const perguntasPorDificuldade = perguntasBase.filter(p => p.dificuldade === dificuldade);
-    const perguntasSorteadas = sortearPerguntas(perguntasPorDificuldade, 7);
+    const quantidadePerguntas = dificuldade === "facil" ? 5 : 7; // 5 fáceis, 7 difíceis
+    const perguntasSorteadas = sortearPerguntas(perguntasPorDificuldade, quantidadePerguntas);
     
     setPerguntas(perguntasSorteadas);
     setModo(dificuldade);
@@ -334,10 +395,10 @@ const Quiz = () => {
               </CardHeader>
               <CardContent>
                 <ul className="text-sm space-y-1 mb-4">
-                  <li>• 7 perguntas aleatórias conceituais</li>
+                  <li>• 5 perguntas aleatórias conceituais</li>
                   <li>• Conceitos fundamentais</li>
                   <li>• Ideal para iniciantes</li>
-                  <li>• Tempo estimado: 7 minutos</li>
+                  <li>• Tempo estimado: 5 minutos</li>
                 </ul>
                 <Button 
                   onClick={() => iniciarQuiz("facil")} 
@@ -398,6 +459,20 @@ const Quiz = () => {
               </div>
             </CardContent>
           </Card>
+
+          {/* TODO: Seção para fontes e arquivos será implementada futuramente
+          <Card className="mt-6">
+            <CardHeader>
+              <CardTitle>📚 Fontes e Materiais de Apoio</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sm text-muted-foreground">
+                Aqui estarão disponíveis artigos científicos, relatórios técnicos e 
+                materiais complementares para aprofundar o conhecimento sobre racismo ambiental.
+              </p>
+            </CardContent>
+          </Card>
+          */}
         </div>
       </div>
     );
@@ -442,18 +517,33 @@ const Quiz = () => {
                 </div>
               </div>
 
-              <div className="space-y-3">
-                <Button onClick={reiniciarQuiz} variant="outline" className="w-full">
-                  <RotateCcw className="h-4 w-4 mr-2" />
-                  Fazer Outro Quiz
+              <div className="flex gap-4 justify-center pt-6">
+                <Button onClick={reiniciarQuiz} className="gap-2">
+                  <RotateCcw className="h-4 w-4" />
+                  Tentar Novamente
                 </Button>
-                
-                {porcentagem < 70 && (
-                  <div className="p-4 bg-blue-50 rounded-lg text-sm">
-                    <p className="font-semibold mb-2">💡 Sugestão de estudo:</p>
-                    <p>Revisite a seção "Racismo Ambiental" e explore mais detalhadamente o mapa interativo para fortalecer seus conhecimentos.</p>
-                  </div>
-                )}
+                <Button variant="outline" asChild>
+                  <a href="/" className="gap-2">
+                    <Home className="h-4 w-4" />
+                    Voltar ao Início
+                  </a>
+                </Button>
+              </div>
+
+              <div className="mt-8 p-4 bg-muted rounded-lg text-left">
+                <h3 className="font-semibold mb-2">📊 Sua Performance:</h3>
+                <div className="space-y-1 text-sm">
+                  {perguntasFiltradas.map((pergunta, index) => (
+                    <div key={pergunta.id} className="flex items-center justify-between">
+                      <span className="flex-1">Pergunta {index + 1}</span>
+                      {respostas[index] === pergunta.resposta_correta ? (
+                        <CheckCircle className="h-4 w-4 text-green-600" />
+                      ) : (
+                        <XCircle className="h-4 w-4 text-red-600" />
+                      )}
+                    </div>
+                  ))}
+                </div>
               </div>
             </CardContent>
           </Card>
@@ -462,38 +552,31 @@ const Quiz = () => {
     );
   }
 
+  // Quiz em andamento
   return (
     <div className="min-h-screen pt-8 pb-16">
-      <div className="container mx-auto px-4 max-w-3xl">
-        {/* Header */}
-        <div className="mb-6">
+      <div className="container mx-auto px-4 max-w-2xl">
+        {/* Cabeçalho */}
+        <div className="mb-8">
           <div className="flex items-center justify-between mb-4">
-            <div className="flex items-center gap-4">
-              <Badge variant="outline" className="text-sm">
-                {modo === "facil" ? "Modo Fácil" : "Modo Difícil"}
-              </Badge>
-              <Button 
-                variant="ghost" 
-                size="sm" 
-                onClick={reiniciarQuiz}
-                className="text-muted-foreground hover:text-foreground"
-              >
-                <Home className="h-4 w-4 mr-2" />
-                Sair
-              </Button>
-            </div>
-            <div className="flex items-center gap-4">
-              <div className="flex items-center gap-2 text-sm">
-                <Clock className="h-4 w-4" />
-                <span className={`font-mono ${tempoRestante <= 10 ? 'text-red-500' : 'text-muted-foreground'}`}>
-                  {Math.floor(tempoRestante / 60)}:{(tempoRestante % 60).toString().padStart(2, '0')}
-                </span>
-              </div>
-              <span className="text-sm text-muted-foreground">
-                {perguntaAtual + 1} de {totalPerguntas}
-              </span>
+            <Badge variant={modo === "facil" ? "default" : "destructive"}>
+              Modo {modo === "facil" ? "Fácil" : "Difícil"}
+            </Badge>
+            <div className="flex items-center gap-2 text-sm text-muted-foreground">
+              <Clock className="h-4 w-4" />
+              {Math.floor(tempoRestante / 60)}:{(tempoRestante % 60).toString().padStart(2, '0')}
             </div>
           </div>
+          
+          <div className="flex items-center justify-between mb-2">
+            <span className="text-sm text-muted-foreground">
+              Pergunta {perguntaAtual + 1} de {totalPerguntas}
+            </span>
+            <span className="text-sm text-muted-foreground">
+              {progresso.toFixed(0)}% concluído
+            </span>
+          </div>
+          
           <Progress value={progresso} className="h-2" />
         </div>
 
@@ -501,60 +584,63 @@ const Quiz = () => {
         <Card>
           <CardHeader>
             <CardTitle className="text-xl">
-              {perguntaCorrente.pergunta}
+              {perguntaCorrente?.pergunta}
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
             {/* Opções */}
             <div className="space-y-3">
-              {perguntaCorrente.opcoes.map((opcao, index) => {
-                let variant: "outline" | "default" | "destructive" = "outline";
-                let icon = null;
-                const letra = String.fromCharCode(65 + index); // A, B, C, D
-
-                if (mostrarExplicacao) {
-                  if (index === perguntaCorrente.resposta_correta) {
-                    variant = "default";
-                    icon = <CheckCircle className="h-4 w-4" />;
-                  } else if (index === respostaSelecionada && respostaSelecionada !== perguntaCorrente.resposta_correta) {
-                    variant = "destructive";
-                    icon = <XCircle className="h-4 w-4" />;
+              {perguntaCorrente?.opcoes.map((opcao, index) => (
+                <Button
+                  key={index}
+                  variant={
+                    respostaSelecionada === null
+                      ? "outline"
+                      : respostaSelecionada === index
+                      ? index === perguntaCorrente.resposta_correta
+                        ? "default"
+                        : "destructive"
+                      : index === perguntaCorrente.resposta_correta && mostrarExplicacao
+                      ? "default"
+                      : "outline"
                   }
-                }
-
-                return (
-                  <Button
-                    key={index}
-                    variant={variant}
-                    onClick={() => responder(index)}
-                    disabled={mostrarExplicacao}
-                    className="w-full justify-start text-left h-auto p-4"
-                  >
-                    <div className="flex items-center gap-3">
-                      <span className="min-w-[24px] h-6 bg-muted rounded flex items-center justify-center text-sm font-semibold">
-                        {letra}
-                      </span>
-                      {icon}
-                      <span className="text-foreground">{opcao}</span>
-                    </div>
-                  </Button>
-                );
-              })}
+                  className="w-full text-left justify-start h-auto p-4"
+                  onClick={() => responder(index)}
+                  disabled={respostaSelecionada !== null}
+                >
+                  <div className="flex items-center gap-3">
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-muted flex items-center justify-center text-sm font-semibold">
+                      {String.fromCharCode(65 + index)}
+                    </span>
+                    <span className="flex-1">{opcao}</span>
+                    {mostrarExplicacao && index === perguntaCorrente.resposta_correta && (
+                      <CheckCircle className="h-5 w-5 text-green-600" />
+                    )}
+                    {mostrarExplicacao && respostaSelecionada === index && index !== perguntaCorrente.resposta_correta && (
+                      <XCircle className="h-5 w-5 text-red-600" />
+                    )}
+                  </div>
+                </Button>
+              ))}
             </div>
 
             {/* Explicação */}
             {mostrarExplicacao && (
-              <div className="mt-6 p-4 bg-blue-50 rounded-lg">
-                <h4 className="font-semibold mb-2 text-foreground">💡 Explicação:</h4>
-                <p className="text-sm text-foreground">{perguntaCorrente.explicacao}</p>
+              <div className="mt-6 p-4 bg-muted rounded-lg">
+                <h4 className="font-semibold mb-2 flex items-center gap-2">
+                  💡 Explicação:
+                </h4>
+                <p className="text-sm">{perguntaCorrente.explicacao}</p>
               </div>
             )}
 
             {/* Botão Próxima */}
             {mostrarExplicacao && (
-              <Button onClick={proximaPergunta} className="w-full mt-4">
-                {perguntaAtual + 1 < totalPerguntas ? "Próxima Pergunta" : "Ver Resultado"}
-              </Button>
+              <div className="flex justify-center pt-4">
+                <Button onClick={proximaPergunta} size="lg">
+                  {perguntaAtual + 1 < totalPerguntas ? "Próxima Pergunta" : "Ver Resultado"}
+                </Button>
+              </div>
             )}
           </CardContent>
         </Card>

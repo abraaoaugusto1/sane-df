@@ -436,6 +436,20 @@ const MapaInterativo = () => {
             </div>
           </CardContent>
         </Card>
+
+        {/* TODO: Seção para fontes e arquivos será implementada futuramente
+        <Card className="mt-8">
+          <CardHeader>
+            <CardTitle>📊 Dados e Arquivos Técnicos</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-sm text-muted-foreground">
+              Aqui estarão disponíveis datasets completos, shapefiles GIS, 
+              metodologias de coleta e análise estatística detalhada.
+            </p>
+          </CardContent>
+        </Card>
+        */}
       </div>
     </div>
   );

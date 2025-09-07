@@ -309,6 +309,20 @@ const RacismoAmbiental = () => {
             </div>
           </CardContent>
         </Card>
+
+        {/* TODO: Seção para fontes e arquivos será implementada futuramente
+        <Card className="mt-8">
+          <CardHeader>
+            <CardTitle>📋 Fontes e Arquivos Adicionais</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-sm text-muted-foreground">
+              Aqui estarão disponíveis dados detalhados, shapefiles georeferenciados e 
+              planilhas de análise espacial para download.
+            </p>
+          </CardContent>
+        </Card>
+        */}
       </div>
     </div>
   );
