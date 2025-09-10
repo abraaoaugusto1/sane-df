@@ -129,11 +129,11 @@ const MapaInterativo = () => {
           const cor = getColor(valor, filtroTipo);
           
           const marker = L.circleMarker([ra.lat, ra.lng], {
-            radius: filtroTipo === "consumo_de_agua" ? Math.sqrt(ra.ete / 10000) + 5 : 8,
+            radius: filtroTipo === "consumo_de_agua" ? Math.sqrt(ra.ete / 10000) + 8 : 8,
             fillColor: cor,
             color: "#000",
             weight: 2,
-            opacity: 0.8,
+            opacity: 1,
             fillOpacity: 0.7
           }).addTo(map);
 
