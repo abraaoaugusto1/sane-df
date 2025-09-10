@@ -50,16 +50,16 @@ const MapaInterativo = () => {
   const mapRef = useRef<HTMLDivElement>(null);
   const mapInstance = useRef<L.Map | null>(null);
   const [selectedRA, setSelectedRA] = useState<typeof brasiliaDados[0] | null>(null);
-  const [filtroTipo, setFiltroTipo] = useState<"saneamento" | "populacao" | "raca">("saneamento");
+  const [filtroTipo, setFiltroTipo] = useState<"qualidade_da_agua" | "populacao" | "raca">("qualidade_da_agua");
 
-  const getColor = (valor: number | string, tipo: "saneamento" | "populacao" | "raca") => {
-    if (tipo === "saneamento") {
+  const getColor = (valor: number | string, tipo: "qualidade_da_agua" | "ete" | "raca") => {
+    if (tipo === "qualidade_da_agua") {
       const v = valor as number;
-      if (v >= 90) return "#22c55e"; // Verde
-      if (v >= 70) return "#f59e0b"; // Amarelo
-      if (v >= 50) return "#f97316"; // Laranja
-      return "#ef4444"; // Vermelho
-    } else if (tipo === "populacao") {
+      if (v >= 99 && v <= 100) return "#22c55e"; // Verde
+      if (v >= 97 && v <= 99) return "#ffe600ff"; // Amarelo
+      if (v >= 0 && v <= 97) return "#f97316"; // Laranja
+      
+    } else if (tipo === "ete") {
       const v = valor as number;
       if (v >= 200000) return "#8b5cf6"; // Roxo escuro
       if (v >= 100000) return "#a78bfa"; // Roxo médio
@@ -124,14 +124,14 @@ const MapaInterativo = () => {
         // Adicionar marcadores para cada RA
         brasiliaDados.forEach((ra) => {
           let valor: number | string;
-          if (filtroTipo === "saneamento") valor = ra.saneamento;
-          else if (filtroTipo === "populacao") valor = ra.populacao;
+          if (filtroTipo === "qualidade_da_agua") valor = ra.qualidade_da_agua ;
+          else if (filtroTipo === "populacao") valor = ra.ete;
           else valor = ra.raca_predominante;
           
           const cor = getColor(valor, filtroTipo);
           
           const marker = L.circleMarker([ra.lat, ra.lng], {
-            radius: filtroTipo === "populacao" ? Math.sqrt(ra.populacao / 10000) + 5 : 8,
+            radius: filtroTipo === "populacao" ? Math.sqrt(ra.ete / 10000) + 5 : 8,
             fillColor: cor,
             color: "#000",
             weight: 2,
@@ -189,7 +189,7 @@ const MapaInterativo = () => {
     }
     
     const valores = brasiliaDados.map(ra => 
-      filtroTipo === "saneamento" ? ra.saneamento : ra.populacao
+      filtroTipo === "qualidade_da_agua" ? ra.qualidade_da_agua : ra.populacao
     );
     const media = valores.reduce((a, b) => a + b, 0) / valores.length;
     const maior = Math.max(...valores);
@@ -232,12 +232,12 @@ const MapaInterativo = () => {
             <CardContent className="space-y-4">
               <div>
                 <label className="text-sm font-medium mb-2 block">Visualização do Mapa:</label>
-                <Select value={filtroTipo} onValueChange={(value: "saneamento" | "populacao" | "raca") => setFiltroTipo(value)}>
+                <Select value={filtroTipo} onValueChange={(value: "qualidade_da_agua" | "populacao" | "raca") => setFiltroTipo(value)}>
                   <SelectTrigger>
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="saneamento">Acesso ao Saneamento</SelectItem>
+                    <SelectItem value="qualidade_da_agua">Acesso a Qualidade da Água</SelectItem>
                     <SelectItem value="populacao">População Total</SelectItem>
                     <SelectItem value="raca">Raça Predominante</SelectItem>
                   </SelectContent>
@@ -249,7 +249,7 @@ const MapaInterativo = () => {
               <div>
                 <h4 className="text-sm font-medium mb-2">Legenda:</h4>
                 <div className="space-y-2">
-                  {filtroTipo === "saneamento" && (
+                  {filtroTipo === "qualidade_da_agua" && (
                     <>
                       <div className="flex items-center gap-2">
                         <div className="w-4 h-4 rounded-full "></div>
