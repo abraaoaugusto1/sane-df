@@ -17,16 +17,9 @@ const Footer = () => {
             <h4 className="text-md font-medium text-foreground mb-4">Fontes de Dados</h4>
             <div className="space-y-2 text-sm text-muted-foreground">
               <div className="space-y-1">
-                <p>📊 <strong>IBGE</strong> - Instituto Brasileiro de Geografia e Estatística</p>
-                <p className="text-xs">Dados demográficos e socioeconômicos do Distrito Federal</p>
-              </div>
-              <div className="space-y-1">
-                <p>🚰 <strong>CAESB</strong> - Companhia de Saneamento Ambiental do DF</p>
-                <p className="text-xs">Informações sobre cobertura de saneamento básico</p>
-              </div>
-              <div className="space-y-1">
-                <p>🏛️ <strong>GDF</strong> - Governo do Distrito Federal</p>
-                <p className="text-xs">Políticas públicas e indicadores sociais</p>
+                  <a href="https://app.powerbi.com/view?r=eyJrIjoiYmRlY2YwMjgtZDc5Ny00MTc1LWJhZWYtNWI3OWM4NjEzZmFmIiwidCI6IjczZGJmMTMyLWE0YTQtNDkwMy1hYzI2LWJiMjhmY2Y3NDdhNCJ9"><li> CAESB:<strong>Clique aqui</strong>: Acesso em: set. 2025</li></a>
+                  <a href="https://www.codeplan.df.gov.br/wp-content/uploads/2018/02/Estudo-Indice-Urbano-de-Desempenho-Ambiental-do-Distrito-Federal-IUDA-DF.pdf"><li> CODEPLAN: 2021<strong> Clique aqui</strong>, Acesso em: set. 2025</li></a>
+                  <a href="https://pdad.ipe.df.gov.br/"><li> PDAD 2024<strong>Clique aqui</strong>, Acesso em: Jul. 2025</li></a>
               </div>
             </div>
           </div>

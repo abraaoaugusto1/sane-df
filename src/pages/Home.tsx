@@ -50,50 +50,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Statistics Section */}
-      <section className="py-16 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-foreground mb-4">Dados em Destaque</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Números que revelam as disparidades no acesso ao saneamento básico
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <Card className="text-center border-accent/20 hover:border-accent/40 transition-colors">
-              <CardHeader>
-                <Droplets className="h-12 w-12 text-water-clean mx-auto mb-4" />
-                <CardTitle className="text-3xl font-bold text-accent">85%</CardTitle>
-                <CardDescription>
-                  Cobertura de água tratada em áreas centrais
-                </CardDescription>
-              </CardHeader>
-            </Card>
-
-            <Card className="text-center border-warning-urgent/20 hover:border-warning-urgent/40 transition-colors">
-              <CardHeader>
-                <Users className="h-12 w-12 text-warning-urgent mx-auto mb-4" />
-                <CardTitle className="text-3xl font-bold text-warning-urgent">45%</CardTitle>
-                <CardDescription>
-                  Cobertura de esgoto em regiões periféricas
-                </CardDescription>
-              </CardHeader>
-            </Card>
-
-            <Card className="text-center border-nature-vibrant/20 hover:border-nature-vibrant/40 transition-colors">
-              <CardHeader>
-                <BarChart3 className="h-12 w-12 text-nature-vibrant mx-auto mb-4" />
-                <CardTitle className="text-3xl font-bold text-nature-vibrant">60%</CardTitle>
-                <CardDescription>
-                  Diferença entre regiões mais e menos atendidas
-                </CardDescription>
-              </CardHeader>
-            </Card>
-          </div>
-        </div>
-      </section>
-
       {/* Features Section */}
       <section className="py-16">
         <div className="container mx-auto px-4">

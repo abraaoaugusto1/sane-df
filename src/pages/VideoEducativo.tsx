@@ -121,18 +121,19 @@ const VideoEducativo = () => {
               <CardContent className="space-y-4">
                 <div className="text-center">
                   <div className="w-20 h-20 bg-gradient-to-br from-earth-500 to-earth-700 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">
-                    Alessandro
+                    Alessandro Henriques Gomes
                     
                     {
                     <img 
-                      src="/sane-df/src/assets/prof.jpg" 
+                      src="/src/assets/prof.jpg" 
                       alt="Professor" 
                       className="w-full h-full rounded-full object-cover"
                     />
                     }
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    Professor especialista em Geografia Urbanaa e Políticas Ambientais
+                    Professor de Geografia da Secretaria de Educação do Distrito Federal desde 2013. 
+
                   </p>
                 </div>
                 
@@ -141,7 +142,7 @@ const VideoEducativo = () => {
                 <div className="space-y-3 text-sm">
                   <div>
                     <h5 className="font-semibold">🎓 Especialização:</h5>
-                    <p>Geografia Urbana, Planejamento Territorial, Justiça Ambiental</p>
+                    <p>Mestrando em Geografia, Pedagogo, Gestor e Orientador Educacional. e Pró-Licenciatura em Geografia</p>
                   </div>
                   <div>
                     <h5 className="font-semibold">📚 Linha de Pesquisa:</h5>
@@ -167,7 +168,7 @@ const VideoEducativo = () => {
               <CardContent className="space-y-3 text-sm">
                 <div className="flex justify-between">
                   <span>Duração estimada:</span>
-                  <span className="font-semibold">15-20 min</span>
+                  <span className="font-semibold">6-7 min</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Nível:</span>
@@ -175,7 +176,7 @@ const VideoEducativo = () => {
                 </div>
                 <div className="flex justify-between">
                   <span>Público-alvo:</span>
-                  <span className="font-semibold">Estudantes</span>
+                  <span className="font-semibold">Estudantes e Sociedade</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Idioma:</span>
@@ -186,20 +187,6 @@ const VideoEducativo = () => {
 
           </div>
         </div>
-
-        {/* TODO: Seção para fontes e arquivos será implementada futuramente
-        <Card className="mt-8">
-          <CardHeader>
-            <CardTitle>📚 Fontes e Materiais Complementares</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <p className="text-sm text-muted-foreground">
-              Aqui estarão disponíveis materiais complementares, artigos científicos e 
-              recursos audiovisuais relacionados ao tema do vídeo.
-            </p>
-          </CardContent>
-        </Card>
-        */}
       </div>
     </div>
   );

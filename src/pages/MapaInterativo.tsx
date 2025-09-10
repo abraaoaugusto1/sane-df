@@ -9,41 +9,41 @@ import { Separator } from "@/components/ui/separator";
 
 // Dados das Regiões Administrativas de Brasília com informações atualizadas
 const brasiliaDados = [
-  { ra: "Água Quente", populacao: 11306, raca_predominante: "Parda", lat: -15.75, lng: -47.85, renda_percapita: 0, saneamento: 11, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0 },
-  { ra: "Águas Claras", populacao: 120107, raca_predominante: "Branca", lat: -15.8342, lng: -48.0264, nivel: "alto", renda_percapita: "4.000 - 5.000", saneamento: 11, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 81.3 },
-  { ra: "Arapoanga", populacao: 49067, raca_predominante: "Parda", lat: -15.6327, lng: -47.6714, renda_percapita: 0, saneamento: 11, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0 },
-  { ra: "Arniqueira", populacao: 44774, raca_predominante: "Parda", lat: -15.8164, lng: -48.1464, renda_percapita: 0, saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 51.7 },
-  { ra: "Brazlândia", populacao: 41859, raca_predominante: "Parda", lat: -15.6514, lng: -48.1975, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 51.2},
-  { ra: "Candangolândia", populacao: 14540, raca_predominante: "Parda", lat: -15.8506, lng: -47.9369, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 74 },
-  { ra: "Ceilândia", populacao: 287113, raca_predominante: "Parda", lat: -15.8159, lng: -48.1075, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 43.1 },
-  { ra: "Cruzeiro", populacao: 26435, raca_predominante: "Branca", lat: -15.8075, lng: -47.9531, nivel: "alto", renda_percapita: "3.000 - 4.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 91.3 },
-  { ra: "Fercal", populacao: 9141, raca_predominante: "Parda", lat: -15.5842, lng: -47.8897, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0 },
-  { ra: "Gama", populacao: 133948, raca_predominante: "Parda", lat: -16.0173, lng: -48.0654, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 54 },
-  { ra: "Guará", populacao: 127952, raca_predominante: "Branca", lat: -15.8331, lng: -47.9653, nivel: "alto", renda_percapita: "3.000 - 4.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 72.9 },
-  { ra: "Itapoã", populacao: 67021, raca_predominante: "Parda", lat: -15.7664, lng: -47.7364, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 13.1 },
-  { ra: "Jardim Botânico", populacao: 75133, raca_predominante: "Branca", lat: -15.8742, lng: -47.8364, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 85 },
-  { ra: "Lago Norte", populacao: 43817, raca_predominante: "Branca", lat: -15.7542, lng: -47.8242, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 76.3 },
-  { ra: "Lago Sul", populacao: 27213, raca_predominante: "Branca", lat: -15.8342, lng: -47.8642, nivel: "alto", renda_percapita: "7.000 - 8.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 75.5 },
-  { ra: "Núcleo Bandeirante", populacao: 22566, raca_predominante: "Parda", lat: -15.8697, lng: -47.9656, nivel: "medio", renda_percapita: "2.000 - 3.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 76.8 },
-  { ra: "Paranoá", populacao: 55551, raca_predominante: "Parda", lat: -15.7542, lng: -47.7642, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 29.8 },
-  { ra: "Park Way", populacao: 22667, raca_predominante: "Branca", lat: -15.8264, lng: -48.0464, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 69 },
-  { ra: "Planaltina", populacao: 121856, raca_predominante: "Parda", lat: -15.6131, lng: -47.6514, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 23.4 },
-  { ra: "Plano Piloto", populacao: 207996, raca_predominante: "Branca", lat: -15.7942, lng: -47.8822, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 94.3 },
-  { ra: "Recanto das Emas", populacao: 105862, raca_predominante: "Parda", lat: -15.9175, lng: -48.0708, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 44.6 },
-  { ra: "Riacho Fundo", populacao: 41040, raca_predominante: "Branca", lat: -15.8864, lng: -48.0064, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 64.9 },
-  { ra: "Riacho Fundo II", populacao: 70180, raca_predominante: "Parda", lat: -15.9164, lng: -48.0364, nivel: "medio", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 55.2 },
-  { ra: "Samambaia", populacao: 227118, raca_predominante: "Parda", lat: -15.8664, lng: -48.0886, nivel: "medio", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 46.5 },
-  { ra: "Santa Maria", populacao: 121635, raca_predominante: "Parda", lat: -16.0075, lng: -48.0142, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 53.5 },
-  { ra: "São Sebastião", populacao: 99050, raca_predominante: "Parda", lat: -15.9042, lng: -47.7764, nivel: "baixo", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 41.6 },
-  { ra: "SCIA/Estrutural", populacao: 38047, raca_predominante: "Parda", lat: -15.8042, lng: -48.1564, nivel: "baixo", renda_percapita: "Até 500", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 9.2 },
-  { ra: "SIA", populacao: 5630, raca_predominante: "Parda", lat: -15.8342, lng: -47.9564, nivel: "medio", renda_percapita: "3.000 - R$ 4.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 90.7 },
-  { ra: "Sobradinho", populacao: 70608, raca_predominante: "Branca", lat: -15.6543, lng: -47.7897, nivel: "medio", renda_percapita: "1.000 - R$ 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 68.7 },
-  { ra: "Sobradinho II", populacao: 79932, raca_predominante: "Parda", lat: -15.6343, lng: -47.8197, nivel: "medio", renda_percapita: "1.000 - R$ 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 49.3 },
-  { ra: "Sol Nascente/Pôr do Sol", populacao: 108713, raca_predominante: "Parda", lat: -15.8564, lng: -48.1264, nivel: "baixo", renda_percapita: 0, saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0 },
-  { ra: "Sudoeste/Octogonal", populacao: 46004, raca_predominante: "Branca", lat: -15.8064, lng: -47.9264, nivel: "alto", renda_percapita: "6.000 - R$ 7.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 98.4 },
-  { ra: "Taguatinga", populacao: 201332, raca_predominante: "Branca", lat: -15.8391, lng: -48.0517, nivel: "medio", renda_percapita: "1.000 - R$ 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 37.2 },
-  { ra: "Varjão", populacao: 9017, raca_predominante: "Parda", lat: -15.7764, lng: -47.8064, nivel: "baixo", renda_percapita: "500 – R$ 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 59.6 },
-  { ra: "Vicente Pires", populacao: 105062, raca_predominante: "Parda", lat: -15.8064, lng: -48.0864, nivel: "alto", renda_percapita: "2.000 - R$ 3.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 24.4 },
+  { ra: "Água Quente", populacao: 11306, raca_predominante: "Parda", lat: -15.75, lng: -47.85, renda_percapita: 0, saneamento: 11, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Águas Claras *2021", populacao: 120107, raca_predominante: "Branca", lat: -15.8342, lng: -48.0264, nivel: "alto", renda_percapita: "4.000 - 5.000", saneamento: 11, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 81.3, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Arapoanga", populacao: 49067, raca_predominante: "Parda", lat: -15.6327, lng: -47.6714, renda_percapita: 0, saneamento: 11, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Arniqueira", populacao: 44774, raca_predominante: "Parda", lat: -15.8164, lng: -48.1464, renda_percapita: 0, saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 51.7, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Brazlândia", populacao: 41859, raca_predominante: "Parda", lat: -15.6514, lng: -48.1975, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 51.2, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 }},
+  { ra: "Candangolândia", populacao: 14540, raca_predominante: "Parda", lat: -15.8506, lng: -47.9369, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 74, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Ceilândia", populacao: 287113, raca_predominante: "Parda", lat: -15.8159, lng: -48.1075, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 43.1, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Cruzeiro", populacao: 26435, raca_predominante: "Branca", lat: -15.8075, lng: -47.9531, nivel: "alto", renda_percapita: "3.000 - 4.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 91.3, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Fercal", populacao: 9141, raca_predominante: "Parda", lat: -15.5842, lng: -47.8897, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Gama", populacao: 133948, raca_predominante: "Parda", lat: -16.0173, lng: -48.0654, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 54, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 9.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Guará", populacao: 127952, raca_predominante: "Branca", lat: -15.8331, lng: -47.9653, nivel: "alto", renda_percapita: "3.000 - 4.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 72.9, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Itapoã", populacao: 67021, raca_predominante: "Parda", lat: -15.7664, lng: -47.7364, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 13.1, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Jardim Botânico", populacao: 75133, raca_predominante: "Branca", lat: -15.8742, lng: -47.8364, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 85, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Lago Norte", populacao: 43817, raca_predominante: "Branca", lat: -15.7542, lng: -47.8242, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 76.3, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Lago Sul", populacao: 27213, raca_predominante: "Branca", lat: -15.8342, lng: -47.8642, nivel: "alto", renda_percapita: "7.000 - 8.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 75.5, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Núcleo Bandeirante", populacao: 22566, raca_predominante: "Parda", lat: -15.8697, lng: -47.9656, nivel: "medio", renda_percapita: "2.000 - 3.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 76.8, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 }},
+  { ra: "Paranoá", populacao: 55551, raca_predominante: "Parda", lat: -15.7542, lng: -47.7642, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 29.8, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Park Way", populacao: 22667, raca_predominante: "Branca", lat: -15.8264, lng: -48.0464, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 69, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Planaltina", populacao: 121856, raca_predominante: "Parda", lat: -15.6131, lng: -47.6514, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 23.4, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Plano Piloto", populacao: 207996, raca_predominante: "Branca", lat: -15.7942, lng: -47.8822, nivel: "alto", renda_percapita: "5.000 - 6.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 94.3, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Recanto das Emas", populacao: 105862, raca_predominante: "Parda", lat: -15.9175, lng: -48.0708, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 44.6, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Riacho Fundo", populacao: 41040, raca_predominante: "Branca", lat: -15.8864, lng: -48.0064, nivel: "medio", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 64.9, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Riacho Fundo II", populacao: 70180, raca_predominante: "Parda", lat: -15.9164, lng: -48.0364, nivel: "medio", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 55.2, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Samambaia", populacao: 227118, raca_predominante: "Parda", lat: -15.8664, lng: -48.0886, nivel: "medio", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 46.5, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Santa Maria", populacao: 121635, raca_predominante: "Parda", lat: -16.0075, lng: -48.0142, nivel: "baixo", renda_percapita: "500 - 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 53.5, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "São Sebastião", populacao: 99050, raca_predominante: "Parda", lat: -15.9042, lng: -47.7764, nivel: "baixo", renda_percapita: "1.000 - 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 41.6, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "SCIA/Estrutural", populacao: 38047, raca_predominante: "Parda", lat: -15.8042, lng: -48.1564, nivel: "baixo", renda_percapita: "Até 500", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 9.2, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "SIA", populacao: 5630, raca_predominante: "Parda", lat: -15.8342, lng: -47.9564, nivel: "medio", renda_percapita: "3.000 - R$ 4.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 90.7, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Sobradinho", populacao: 70608, raca_predominante: "Branca", lat: -15.6543, lng: -47.7897, nivel: "medio", renda_percapita: "1.000 - R$ 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 68.7, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Sobradinho II", populacao: 79932, raca_predominante: "Parda", lat: -15.6343, lng: -47.8197, nivel: "medio", renda_percapita: "1.000 - R$ 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 49.3, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Sol Nascente/Pôr do Sol", populacao: 108713, raca_predominante: "Parda", lat: -15.8564, lng: -48.1264, nivel: "baixo", renda_percapita: 0, saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 0, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Sudoeste/Octogonal", populacao: 46004, raca_predominante: "Branca", lat: -15.8064, lng: -47.9264, nivel: "alto", renda_percapita: "6.000 - R$ 7.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 98.4, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Taguatinga", populacao: 201332, raca_predominante: "Branca", lat: -15.8391, lng: -48.0517, nivel: "medio", renda_percapita: "1.000 - R$ 2.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 37.2, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Varjão", populacao: 9017, raca_predominante: "Parda", lat: -15.7764, lng: -47.8064, nivel: "baixo", renda_percapita: "500 – R$ 1.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 59.6, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
+  { ra: "Vicente Pires", populacao: 105062, raca_predominante: "Parda", lat: -15.8064, lng: -48.0864, nivel: "alto", renda_percapita: "2.000 - R$ 3.000", saneamento: 1, qualidade_da_agua: 1, consumo_de_agua: 1,  areas_verdes: 24.4, analises: { cloro: 22, coliformes: 28, escherichia: 25, turbidez: 25 }, conformidade: { cloro: 98.2, coliformes: 97.8, escherichia: 100, turbidez: 97.5 } },
 ];
 
 const MapaInterativo = () => {
@@ -67,9 +67,9 @@ const MapaInterativo = () => {
       return "#e9d5ff"; // Roxo muito claro
     } else {
       const v = valor as string;
-      if (v === "Branca") return "#3b82f6"; // Azul
-      if (v === "Parda") return "#f59e0b"; // Amarelo
-      if (v === "Preta") return "#ef4444"; // Vermelho
+      if (v === "Branca") return "#ffffffff"; // Azul
+      if (v === "Parda") return "#8c423c"; // Amarelo
+      if (v === "Preta") return "#000000"; // Vermelho
       return "#6b7280"; // Cinza
     }
   };
@@ -144,10 +144,7 @@ const MapaInterativo = () => {
               <h3 class="font-bold text-sm mb-2">${ra.ra}</h3>
               <p class="text-xs mb-1"><strong>População:</strong> ${ra.populacao.toLocaleString()}</p>
               <p class="text-xs mb-1"><strong>Raça Predominante:</strong> ${ra.raca_predominante}</p>
-              <p class="text-xs"><strong>Renda Percapita:</strong> ${ra.renda_percapita}R$</p>
-              <p class="text-xs"><strong>Saneamento:</strong> ${ra.saneamento}%</p>
-              <p class="text-xs"><strong>Qualidade da Água:</strong> ${ra.qualidade_da_agua}%</p>
-              <p class="text-xs"><strong>Consumo de Água:</strong> ${ra.consumo_de_agua}%</p>
+              <p class="text-xs mb-1"><strong>Renda Per Capita:</strong> R$ ${ra.renda_percapita}</p>
               <p class="text-xs"><strong>Áreas Verdes:</strong> ${ra.areas_verdes}%</p>
             </div>
           `);
@@ -342,7 +339,7 @@ const MapaInterativo = () => {
           </div>
         </div>
 
-        {/* Detalhes da RA Selecionada */}
+{/* Detalhes da RA Selecionada */}
         {selectedRA && (
           <Card className="mb-8">
             <CardHeader>
@@ -353,49 +350,32 @@ const MapaInterativo = () => {
             <CardContent>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <div className="space-y-3">
-                  <h4 className="font-semibold text-primary">Dados Demográficos</h4>
+                  <h4 className="font-semibold text-primary">1) População</h4>
                   <div className="space-y-2 text-sm">
-                    <p><span className="font-medium">População:</span> {selectedRA.populacao.toLocaleString()} habitantes</p>
-                    <p><span className="font-medium">Raça Predominante:</span> {selectedRA.raca_predominante}</p>
-                    <p><span className="font-medium">Nível Socioeconômico:</span> 
-                      <Badge variant={getNivelVariant(selectedRA.nivel)} className="ml-2">
-                        {getNivelTexto(selectedRA.nivel)}
-                      </Badge>
-                    </p>
+                    <p><span className="font-medium">Total:</span> {selectedRA.populacao.toLocaleString()} habitantes</p>
                   </div>
                 </div>
 
                 <div className="space-y-3">
-                  <h4 className="font-semibold text-primary">Saneamento e Saúde</h4>
+                  <h4 className="font-semibold text-primary">2) Raça Predominante</h4>
                   <div className="space-y-2 text-sm">
-                    <p><span className="font-medium">Acesso ao Saneamento:</span> {selectedRA.saneamento}%</p>
-                    <p><span className="font-medium">Áreas Verdes:</span> {selectedRA.areas_verdes}%</p>
+                    <p><span className="font-medium">Predominante:</span> {selectedRA.raca_predominante}</p>
                   </div>
                 </div>
 
                 <div className="space-y-3">
-                  <h4 className="font-semibold text-primary flex items-center gap-2">
-                    🔷 Gráfico "Análises por Parâmetro"
-                  </h4>
+                  <h4 className="font-semibold text-primary">3) Renda Per Capita</h4>
                   <div className="space-y-2 text-sm">
-                    <p><span className="font-medium">Cloro Residual Livre (mg/L):</span> 25%</p>
-                    <p><span className="font-medium">Coliformes Totais (P-A/100mL):</span> 25%</p>
-                    <p><span className="font-medium">Escherichia Coli (P-A/100mL):</span> 25%</p>
-                    <p><span className="font-medium">Turbidez (uT):</span> 25%</p>
+                    <p><span className="font-medium">Valor:</span> R$ {selectedRA.renda_percapita.toLocaleString()}</p>
                   </div>
                 </div>
 
                 <div className="space-y-3">
-                  <h4 className="font-semibold text-primary flex items-center gap-2">
-                    🔷 Gráfico "Conformidade da Qualidade da Água por Parâmetro"
-                  </h4>
+                  <h4 className="font-semibold text-primary">7) Áreas Verdes</h4>
                   <div className="space-y-2 text-sm">
-                    <p><span className="font-medium">Cloro Residual Livre (mg/L):</span> 99,17%</p>
-                    <p><span className="font-medium">Coliformes Totais (P-A/100mL):</span> 98,49%</p>
-                    <p><span className="font-medium">Escherichia Coli (P-A/100mL):</span> 100,00%</p>
-                    <p><span className="font-medium">Turbidez (uT):</span> 98,35%</p>
+                    <p><span className="font-medium">Cobertura:</span> {selectedRA.areas_verdes}%</p>
                   </div>
-                </div>  
+                </div>
               </div>
             </CardContent>
           </Card>
@@ -443,20 +423,6 @@ const MapaInterativo = () => {
             </div>
           </CardContent>
         </Card>
-
-        {/* TODO: Seção para fontes e arquivos será implementada futuramente
-        <Card className="mt-8">
-          <CardHeader>
-            <CardTitle>📊 Dados e Arquivos Técnicos</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <p className="text-sm text-muted-foreground">
-              Aqui estarão disponíveis datasets completos, shapefiles GIS, 
-              metodologias de coleta e análise estatística detalhada.
-            </p>
-          </CardContent>
-        </Card>
-        */}
       </div>
     </div>
   );
