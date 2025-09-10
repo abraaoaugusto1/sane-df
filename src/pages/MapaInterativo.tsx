@@ -60,10 +60,9 @@ const MapaInterativo = () => {
       if (v >= 0 && v <= 97) return "#f97316"; // Laranja
     } else if (tipo === "consumo_de_agua") {
       const v = valor as number;
-      if (v >= 99 && v <= 100) return "#22c55e"; // Verde
-      if (v >= 97 && v <= 99) return "#ffe600ff"; // Amarelo
-      if (v >= 0 && v <= 97) return "#f97316"; // Laranja
-      return "#e9d5ff"; // Roxo muito claro
+      if (v <= 100 && v >= 95) return "#22c55e"; // Verde
+      if (v <= 95 && v >= 90) return "#ffe600ff"; // Amarelo
+      if (v <= 90 && v >= 0) return "#f97316"; // Laranja
     } else {
       const v = valor as string;
       if (v === "Branca") return "#ffffffff"; // Azul
@@ -124,7 +123,7 @@ const MapaInterativo = () => {
         brasiliaDados.forEach((ra) => {
           let valor: number | string;
           if (filtroTipo === "qualidade_da_agua") valor = ra.qualidade_da_agua ;
-          else if (filtroTipo === "consumo_de_agua") valor = ra.ete;
+          else if (filtroTipo === "consumo_de_agua") valor = ra.consumo_de_agua;
           else valor = ra.raca_predominante;
           
           const cor = getColor(valor, filtroTipo);
