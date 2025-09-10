@@ -121,17 +121,18 @@ const VideoEducativo = () => {
               <CardContent className="space-y-4">
                 <div className="text-center">
                   <div className="w-20 h-20 bg-gradient-to-br from-earth-500 to-earth-700 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">
-                    Prof
-                    {/* TODO: Substituir por imagem do professor quando disponível
+                    Alessandro
+                    
+                    {
                     <img 
-                      src="/assets/professor-photo.jpg" 
+                      src="/sane-df/src/assets/prof.jpg" 
                       alt="Professor" 
                       className="w-full h-full rounded-full object-cover"
                     />
-                    */}
+                    }
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    Professor especialista em Geografia Urbana e Políticas Ambientais
+                    Professor especialista em Geografia Urbanaa e Políticas Ambientais
                   </p>
                 </div>
                 
@@ -144,7 +145,8 @@ const VideoEducativo = () => {
                   </div>
                   <div>
                     <h5 className="font-semibold">📚 Linha de Pesquisa:</h5>
-                    <p>Desigualdades socioambientais em contextos urbanos</p>
+                    <p>Linguagens para o Ensino da Geografia</p>
+                    <p>Especialista em desigualdades socioespaciais</p>
                   </div>
                   <div>
                     <h5 className="font-semibold">🏛️ Instituição:</h5>
