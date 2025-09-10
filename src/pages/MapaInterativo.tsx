@@ -395,30 +395,61 @@ const MapaInterativo = () => {
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <h4 className="font-semibold mb-3">📊 Fontes Primárias:</h4>
+                <h4 className="font-semibold mb-3">📊 Fontes de Dados:</h4>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• <strong>IBGE:</strong> Censo Demográfico 2022</li>
-                  <li>• <strong>CAESB:</strong> Relatórios de Cobertura 2024</li>
-                  <li>• <strong>GDF:</strong> Dados da Secretaria de Saúde</li>
-                  <li>• <strong>SNIS:</strong> Sistema Nacional de Informações sobre Saneamento</li>
+                  <a href="https://app.powerbi.com/view?r=eyJrIjoiYmRlY2YwMjgtZDc5Ny00MTc1LWJhZWYtNWI3OWM4NjEzZmFmIiwidCI6IjczZGJmMTMyLWE0YTQtNDkwMy1hYzI2LWJiMjhmY2Y3NDdhNCJ9"><li>• CAESB:<strong>Clique aqui</strong>: Acesso em: set. 2025</li></a>
+                  <a href="https://www.codeplan.df.gov.br/wp-content/uploads/2018/02/Estudo-Indice-Urbano-de-Desempenho-Ambiental-do-Distrito-Federal-IUDA-DF.pdf"><li>• CODEPLAN: 2021<strong> Clique aqui</strong>, Acesso em: set. 2025</li></a>
+                  <a href="https://pdad.ipe.df.gov.br/"><li>• PDAD 2024<strong>Clique aqui</strong>, Acesso em: Jul. 2025</li></a>
                 </ul>
               </div>
+
               <div>
-                <h4 className="font-semibold mb-3">📁 Arquivos Disponíveis:</h4>
-                <div className="space-y-2">
-                  <Button variant="outline" size="sm" className="w-full justify-start">
-                    📄 Relatório Completo de Análise (.pdf)
-                  </Button>
-                  <Button variant="outline" size="sm" className="w-full justify-start">
-                    📊 Planilha de Dados (.xlsx)
-                  </Button>
-                  <Button variant="outline" size="sm" className="w-full justify-start">
-                    🗺️ Shapefiles Georeferenciados (.zip)
-                  </Button>
-                  <Button variant="outline" size="sm" className="w-full justify-start">
-                    📋 Metodologia de Coleta (.docx)
-                  </Button>
-                </div>
+                <h4 className="font-semibold mb-3">📚 Bibliografia Acadêmica:</h4>
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  <li>• BULLARD, R. Enfrentando o racismo ambiental no século XXI. In: ACSELRAD, H.;
+                  HERCULANO, S.; PÁDUA, J. A. (Org.). Justiça ambiental e cidadania. Rio de Janeiro: Relume
+                  Dumará, 2004. p. 41-68.</li>
+                  <br />
+                  <br />
+                  <strong>Crade of Waters</strong>. Instituto Sociedade, População e Natureza, Brasília, DF. Disponível em:
+                  <a href="https://ispn.org.br/en/biomes/cerrado/cerrado-cradle-of-waters/"><strong>Clique aqui</strong></a>. Acesso em 02 ago.2025.
+                  DISTRITO FEDERAL. Agência Reguladora de Águas, Energia e Saneamento Básico. <strong>Painel
+                  de Informações dos serviços de abastecimento de água e esgoto.</strong> [Brasília], ADASA, 2025.
+                  Disponível em:
+                  <a href="https://app.powerbi.com/view?r=eyJrIjoiYmRlY2YwMjgtZDc5Ny00MTc1LWJhZWYtNWI3OWM4
+                  NjEzZmFmIiwidCI6IjczZGJmMTMyLWE0YTQtNDkwMy1hYzI2LWJiMjhmY2Y3NDdhNCJ9"><strong>Clique aqui</strong></a>
+                  Acesso em 02 ago. 2025.
+                  <br />
+                  <br />
+                  _______ LEI Nº 3.833, DE 27 DE MARÇO DE 2006. Dispõe sobre a educação ambiental, institui a
+                  Política de Educação Ambiental do Distrito Federal, cria o Programa de Educação Ambiental do
+                  Distrito Federal, complementa a Lei Federal nº 9.795/ 99 no âmbito do Distrito Federal, e dá outras
+                  providências. Diário Oficial do Distrito Federal, Seção 1, Brasília, DF, Ano XL n° 66, p. 1-3, 27 de
+                  março de 2006.
+                  Disponível em: <a href="https://www.sinj.df.gov.br/sinj/Norma/54488/Lei_3833_27_03_2006.html"><strong>Clique aqui</strong></a>. Acesso
+                  em 02 ago.2025.
+                  FEIFEL, Bianca. Berço de bacias hidrográficas, DF tem 200 mil pessoas sem acesso à
+                  água potável
+                  <br />
+                  <br />
+                  <strong>Brasil de Fato</strong>, Brasília, DF, 29 de março de 2024. Disponível em:
+                  <a href="https://www.brasildefato.com.br/2024/03/29/berco-de-bacias-hidrograficas-df-tem-200-
+                  mil-pessoas-sem-acesso-a-agua-potavel/"><strong>Clique aqui</strong></a>. Acesso em 06 ago.2025.
+                  <br />
+                  <br />
+                  FREITAS, Fernando Garcia de; MAGNABOSCO, Ana Lélia. <strong>Saneamento é saúde</strong>. Como a
+                  falta de acesso à infraestrutura básica afeta a incidência de doenças relativas ao saneamento
+                  ambiental inadequado no Brasil? Instituto Trata Brasil, março de 2025. Disponível em:
+                  <a href="https://tratabrasil.org.br/wp-content/uploads/2025/03/ESTUDO-COMPLETO-Saneamento-e-sau
+                  de-Como-a-falta-de-acesso-a-infraestrutura-basica-afeta-as-incidencias-de-doencas-relacionad
+                  as-ao-saneamento-ambiental-inadequado-no-Brasil-TRATA-BRASIL.pdf"><strong>Clique aqui</strong></a>. Acesso em 06
+                  ago.2025
+                  <br />
+                  <br />
+                  JESUS, Victor de. Racializando o olhar (sociológico) sobre a saúde ambiental em saneamento
+                  da população negra: um continuum colonial chamado racismo ambiental. <strong>Saúde Soc. São
+                  Paulo</strong>, v.29, n.2, e180519, 2020.
+                </ul>
               </div>
             </div>
           </CardContent>
