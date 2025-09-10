@@ -3,6 +3,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { FileVideo, Users, Clock } from "lucide-react";
+import professorImage from "@/assets/Capture.jpg";
 
 const VideoEducativo = () => {
 
@@ -34,22 +35,18 @@ const VideoEducativo = () => {
               </CardHeader>
               <CardContent>
                 <div className="aspect-video bg-gradient-to-br from-earth-100 to-earth-200 rounded-lg flex flex-col items-center justify-center text-center p-8">
-                  <FileVideo className="h-16 w-16 text-earth-600 mb-4" />
-                  <h3 className="text-xl font-semibold mb-2 text-foreground">Vídeo Educativo</h3>
-                  <p className="text-muted-foreground">
-                    Conteúdo educativo será disponibilizado via sistema de gerenciamento
-                  </p>
-                  {/* TODO: Substituir por player do YouTube quando disponível
+                  
+                  {
                   <iframe 
-                    width="560"
-                    height="315"
-                    src="https://www.youtube.com/embed/VIDEO_ID_AQUI"
+                    width="700"
+                    height="415"
+                    src="https://www.youtube.com/embed/NXkWoD2vFzo?si=SZt_KfNL5oDbHSja"
                     title="Racismo Ambiental no Distrito Federal"
                     frameBorder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
                   ></iframe>
-                  */}
+                  }
                 </div>
               </CardContent>
             </Card>
@@ -120,29 +117,25 @@ const VideoEducativo = () => {
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="text-center">
-                  <div className="w-20 h-20 bg-gradient-to-br from-earth-500 to-earth-700 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">
-                    Alessandro Henriques Gomes
-                    
-                    {
+                  <div className="w-25 h-25 mx-auto mb-3 overflow-hidden rounded-full">
                     <img 
-                      src="/src/assets/prof.jpg" 
-                      alt="Professor" 
-                      className="w-full h-full rounded-full object-cover"
+                      src={professorImage} 
+                      alt="Professor especialista" 
+                      className="w-full h-full object-cover rounded-full"
                     />
-                    }
+
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    Professor de Geografia da Secretaria de Educação do Distrito Federal desde 2013. 
-
+                    Professor de Geografia da Secretaria de Educação do Distrito Federal desde 2013.
                   </p>
                 </div>
-                
+                <div className="mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">Alessandro Henriques Gomes</div>
                 <Separator />
                 
                 <div className="space-y-3 text-sm">
                   <div>
                     <h5 className="font-semibold">🎓 Especialização:</h5>
-                    <p>Mestrando em Geografia, Pedagogo, Gestor e Orientador Educacional. e Pró-Licenciatura em Geografia</p>
+                    <p>Mestrando em Geografia, Pedagogo, Gestor e Orientador Educacional e Pró-Licenciatura em Geografia</p>
                   </div>
                   <div>
                     <h5 className="font-semibold">📚 Linha de Pesquisa:</h5>
