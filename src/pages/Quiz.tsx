@@ -185,7 +185,7 @@ const perguntasBase: Pergunta[] = [
     explicacao: "A equidade racial exige priorização de investimentos em regiões com piores indicadores (Sol Nascente, Fercal, SCIA), combinando saneamento, saúde e desenvolvimento socioeconômico.",
     dificuldade: "dificil"
   },
-  {
+  /*{
     id: 15,
     pergunta: "A 'gentrificação verde' é um risco porque:",
     opcoes: [
@@ -197,7 +197,7 @@ const perguntasBase: Pergunta[] = [
     resposta_correta: 1,
     explicacao: "Gentrificação verde ocorre quando melhorias ambientais valorizam imóveis, expulsando população de baixa renda. É crucial implementar melhorias mantendo acessibilidade habitacional.",
     dificuldade: "dificil"
-  },
+  },*/
   {
     id: 16,
     pergunta: "No contexto do DF, qual indicador melhor demonstra racismo ambiental?",

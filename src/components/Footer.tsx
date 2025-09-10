@@ -49,7 +49,7 @@ const Footer = () => {
         <Separator className="my-6" />
         
         <div className="text-center text-sm text-muted-foreground">
-          <p>© 2024 Sane DF - Justiça Ambiental. Desenvolvido para fins acadêmicos e sociais.</p>
+          <p>© 2025 Sane DF - Justiça Ambiental. Desenvolvido para fins acadêmicos e sociais.</p>
         </div>
       </div>
     </footer>
